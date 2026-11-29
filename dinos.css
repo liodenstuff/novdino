@@ -1,0 +1,396 @@
+@import url('https://fonts.googleapis.com/css2?family=Frijole&family=Piedra&display=swap');
+    body {font-family: "Piedra", serif;}
+    .topbar {font-family: "Frijole", system-ui;}
+    .navbar {font-family: "Piedra", serif;}
+
+/*Pagedoll*/
+.container.main::after {
+    background-image: url('https://i.postimg.cc/DyLNvWxR/lioden-wardrobe-(10).png');
+    background-size: 100% !important;
+    background-repeat: no-repeat !important;
+    position: fixed;
+    display: block;
+    height: 250px;
+    width: 350px;
+    right: 0px;
+    bottom: 0px;
+    pointer-events:none;
+    z-index: 100;}
+
+/*Logo*/
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+    content: url('https://i.postimg.cc/RWy2jtvQ/lioden-wardrobe-(4).png') !important;
+    width: 195px !important;
+    position: relative;
+    top: -250%;}
+
+/*Background*/
+body {
+    background: url('https://static.lioden.com/images/dynamic/backgrounds/ancientskydivers.png') center center fixed !important;
+    color: #3F3C26 !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-position: right top !important;
+    -webkit-background-size: cover !important;
+    background-size: cover !important;}
+
+@media screen and (max-width: 600px){
+body {
+    background: url('https://static.lioden.com/images/dynamic/backgrounds/giraffatitanjura.png') center center fixed !important;
+    background-size: cover !important;
+    color: #3F3C26 !important}}
+
+/*Big Container*/
+.container.main {
+    background: rgba(148, 136, 122, 0.3);
+    border: solid 5px;
+    box-shadow: 10px 10px 100px #777E91;
+    border-radius: 5px;}
+
+/*Scrollbar*/
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px; }
+::-webkit-scrollbar-track {
+    background: #3F3C26;}
+::-webkit-scrollbar-thumb {
+    background: #656335;} 
+
+/*King Stuff*/
+div#lion_image {
+    opacity: 0.8;
+    filter: drop-shadow(5px 5px 10px #C4C4D0);
+    border: 10px solid #C4C4D0;
+    border-radius: 100%;
+    overflow: hidden;}
+div#lion_image:hover {
+    opacity: 1;}
+
+table#player img {
+    opacity: 0.8;
+    border-radius: 100%;}
+
+/*Main Stuff, All The Stuff*/
+.navbar {
+    background: #656335 !important;
+    color: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 0% !important;}
+.navbar li a {
+    color: #C4C4D0 !important;}
+.navbar li a:hover {
+    background: #777E91 !important;
+    color: #3F3C26 !important;
+    border: none !important;
+    border-radius: 35px !important; 
+    box-shadow: 10px 10px 100px #C4C4D0 !important;
+    transition: 0.5s !important;}
+
+.badge {
+    background: #C4C4D0 !important;
+    color: #3F3C26 !important;}
+
+.topbar {
+    background: #3F3C26 !important;
+    color: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 10px !important;}
+img[src$="gold.png"] {
+    content:url('https://static.lioden.com/images/items/Other/fossilafrovenator.png')!important;
+    width: 20px !important;
+    height: 20px !important;}
+img[src$="silver.png"] {
+    content:url('https://static.lioden.com/images/items/Other/ammonitefossil.png')!important;
+    width: 20px !important;
+    height: 20px !important;}
+
+h1 {
+    color: #3F3C26 !important;
+    font-size: 60px;
+    text-align: center !important;
+    font-family: "Frijole", system-ui;
+    text-shadow: #C4C4D0 1px 1px 10px;}
+h3 {
+    color: #3F3C26 !important;
+    font-size: 100%;
+    text-shadow: #C4C4D0 2px 2px 10px;}
+
+.breadcrumb {
+    background: #3F3C26 !important;
+    color: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 5px !important;} 
+.breadcrumb .active {
+    color: #C4C4D0; }
+.breadcrumb::after {
+    content: "CSS by Alflyingpanda (266041)";
+    color: #f0f0f0 !important;
+    position: absolute;
+    right: 15%;
+    z-index: 100;}
+
+.feature {
+    background: #777E91 !important;
+    color: #3F3C26 !important;
+    border: 3px double #3F3C26 !important;
+    border-radius: 5px !important;}
+
+div.left {
+    background: #C4C4D0 !important;
+    color: #3F3C26 !important;
+    border: none !important;
+    border-radius: 5px !important;}
+.xsmall {
+    font-size: 14px !important;}
+
+input, select, button.button,
+a.btn.btn-default.button {
+    background: #3F3C26 !important;
+    border: none !important;
+    border-radius: 100px !important;
+    color: #C4C4D0 !important;
+    text-shadow: none !important;}
+
+textarea {
+    background: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    color: #3F3C26 !important;}
+#editdetailspanel .right {
+    background: #777E91 !important;
+    border: none !important;
+    border-radius: 0 !important;}
+
+.table {
+    background: rgba(119, 126, 145, 0.5);
+    border: 0 !important;
+    border-collapse: separate;
+    border-radius: 20px;}
+.table .left {
+    background: #656335 !important;
+    border-radius: 0 !important;}
+.inner-table .left {
+    background: #777E91 !important;
+    border-radius: 50px !important;}
+.inner-table .right {
+    background: #656335 !important;
+    border-radius: 50px !important; 
+    color: #C4C4D0 !important;} 
+.right_odd {
+    background: none !important;}
+
+.top {
+    background: #777E91 !important;
+    color: #3F3C26 !important;
+    border: 3px solid #C4C4D0 !important;
+    border-radius: 20px 20px 0 0 !important;}
+.bottom {
+    background: #777E91 !important;
+    color: #3F3C26 !important;
+    border: 3px solid #C4C4D0 !important;
+    border-radius: 0 0 20px 20px !important;}
+th {
+    background: #777E91 !important;
+    color: #3F3C26 !important;
+    border: 3px solid #C4C4D0 !important;
+    border-radius: 10px 10px 0 0 !important;}
+.bottom a:visited, .bottom a {
+    text-decoration: none !important;}
+
+/*Comment Stuff*/
+div#commentBox {
+    background: rgba(148, 136, 122, 0.5) !important;
+    border: 2px solid #3F3C26 !important;
+    border-radius: 5px !important;
+    color: #C4C4D0 !important;}
+#postComment {
+    background: #3F3C26 !important;}
+.text-muted { 
+    color: #3F3C26 !important; }
+
+input.bad {
+    background: #3F3C26 !important;}
+input.bad a {
+    color: #94887A !important;}
+
+table#player.table hr {
+    display: none !important;}
+table#player.table div.xlarge { 
+    margin-top: 10px !important;}
+
+/*Side Bar Stuff*/
+.panel {
+    background: rgba(119, 126, 145, 0.5) !important;
+    color: #3F3C26 !important;
+    border: 2px solid #C4C4D0 !important;
+    border-radius: 5px !important;
+    box-shadow: none !important;}
+
+/*IMP*/.progress-bar {
+    background: #656335 !important; 
+    border-radius: 0 20px 20px 0 !important;}
+
+/*Bar Text, Background*/
+.progress div {
+    color: #C4C4D0 !important;}
+.progress {
+    background: #3F3C26;
+    color: #C4C4D0 !important;
+    border-radius: 0 20px 20px 0 !important;}
+
+/*Links, Alerts*/
+a:link,
+a:visited {
+    color: #C4C4D0 !important;
+    background: none !important;
+    text-shadow: 1px 1px 2px #777E91;}
+a:hover {
+    color: #94887A !important;
+    text-shadow: 3px 2px 10px #3F3C26;}
+
+.alert {
+    background: #656335 !important;
+    color: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 5px !important;
+    text-align: center !important;}
+
+/*Cave Stuff, Dynasty, Achievements Images*/
+.cave-grid, .mound-grid {
+    background: #656335 !important;
+    color: #C4C4D0 !important;
+    border: none !important;
+    border-radius: 20px !important;}
+img[src$="unsortedlionsbanner.png"] {
+    background: url('https://i.postimg.cc/ZY1gzPL4/lioden-wardrobe-(1).png') !important;
+    padding-left: 100%;
+    background-size: 70% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 90% !important;
+    height: 90px !important;
+    width: 260px !important;}
+img[src$="nestingbanner.png"] {
+    background: url('https://i.postimg.cc/WpQKcm7N/lioden-wardrobe-(9).png');
+    padding-left: 100%;
+    background-size: 60% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 50% !important; 
+    height: 90px !important;
+    width: 260px !important;}
+img[src$="prideoverviewbanner.png"] {
+    background: url('https://i.postimg.cc/yN8B3h52/lioden-wardrobe.png') !important;
+    padding-left: 100%;
+    background-size: 70% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 90% !important;
+    height: 90px !important;
+    width: 260px !important;}
+
+img[src$="cavedefault.jpg"] {
+    background: url('https://i.postimg.cc/hPTYDJCq/lioden-wardrobe-(5).png') !important;
+    padding-left: 100%;
+    background-size: 70% !important;
+    background-repeat: no-repeat !important;
+    height: 130px !important;
+    background-position: 50% -110% !important;
+    width: 240px !important;}
+.mound-grid img {
+    background: url('https://www.lioden.com/images/items/Beetles/EVENTBEETLE_trilobite.png');
+    width: 0;
+    height: 0;
+    padding-top: 92px !important;
+    padding-right: 130px;
+    background-size: 70% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 50% !important;}
+
+img[src$="den_ancestors.png"] {
+    background: url('https://i.postimg.cc/PrY7XL6s/lioden-wardrobe-(6).png')!important;
+    width: 0;
+    height: 0;
+    padding-top: 80px !important;
+    padding-right: 130px;
+    background-size: 80% !important;
+    background-repeat: no-repeat !important;
+    background-position: 150% 110% !important;}
+img[src$="ancestorsfem.png"] {
+    background: url('https://i.postimg.cc/15wdmgWm/lioden-wardrobe-(2).png')!important;
+    width: 0;
+    height: 0;
+    padding-top: 80px !important;
+    padding-right: 130px;
+    background-size: 40% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 50% !important;}
+img[src$="achievements.png"] {
+    background: url('https://i.postimg.cc/jqG9Y6hs/lioden-wardrobe-(7).png')!important;
+    width: 0;
+    height: 0;
+    padding-top: 80px !important;
+    padding-right: 130px;
+    background-size: 90% !important;
+    background-repeat: no-repeat !important;
+    background-position: 190% 100% !important;}
+img[src$="showcase.png"] {
+    background:url('https://i.postimg.cc/CLk2hZvY/lioden-wardrobe-(3).png')!important;
+    width: 0;
+    height: 0;
+    padding-top: 80px !important;
+    padding-right: 130px;
+    background-size: 80% !important;
+    background-repeat: no-repeat !important;
+    background-position: 50% 100% !important;}
+img[src$="beetlebook.png"] {
+    background:url('https://i.postimg.cc/CMWtpC4w/lioden-wardrobe-(8).png')!important;
+    width: 0;
+    height: 0;
+    padding-top: 80px !important;
+    padding-right: 130px;
+    background-size: 70% !important;
+    background-repeat: no-repeat !important;
+    background-position: 90% 100% !important;}
+
+/*Mobile Stuff*/
+.navbar-toggle {
+    border: none !important;
+    background: #3F3C26 !important;}
+
+.navbar-collapse {
+    box-shadow: none !important;
+    border-top: none !important;}
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+.breadcrumb::after {
+    right: 20%;}}
+@media only screen and (max-width: 991px) and (min-width: 768px)  {
+.breadcrumb::after {
+    right: 20%;}}
+@media only screen and (max-width: 767px) {
+.breadcrumb::after {
+    right: 22%;}}
+
+/*Boxes*/
+.box1 {
+    background: linear-gradient(to bottom,#3F3C26,#656335);
+    color: #C4C4D0;
+    text-shadow: #777E91 1px 1px 3px !important;
+    height: 100% !important;
+    width: 70% !important;
+    padding: 1%;
+    border: 5px solid #777E91;
+    border-radius: 0 !important;
+    box-shadow: 1px 1px 20px #C4C4D0;
+    overflow: auto;}
+
+/*Stuff to Ignore*/
+.right_odd, #clans .left {
+    background: none !important;
+    border: none !important;
+    visibility: visible !important;}
+.col-md-9 {
+    background: transparent !important;
+    border-right: none;}
+div.slider.round  {
+    background: #C4C4D0 !important;}
+div.slider.round::before {
+    background: #777E91 !important;}
